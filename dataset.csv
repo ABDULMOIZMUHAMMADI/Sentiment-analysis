@@ -1,0 +1,13 @@
+text,label
+"I absolutely love this product! It works perfectly.",Positive
+"Terrible experience. The item was broken and support was rude.",Negative
+"It's okay, does the job but nothing special.",Neutral
+"Best purchase I've made all year. Highly recommended.",Positive
+"Waste of money. Do not buy.",Negative
+"Average quality, faster delivery than expected.",Neutral
+"The design is beautiful but the functionality is lacking.",Neutral
+"Absolutely fantastic service and great quality.",Positive
+"Disappointed. Not as described.",Negative
+"Just arrived. Looks good so far.",Neutral
+"I am very happy with this.",Positive
+"This is garbage.",Negative
